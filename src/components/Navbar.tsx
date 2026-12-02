@@ -1,10 +1,10 @@
-
 "use client";
 
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
+import { UserIcon } from "lucide-react";
 
 export default function Navbar() {
     const t = useTranslations("navbar");
@@ -21,7 +21,7 @@ export default function Navbar() {
         { label: t("campaigns"), href: "/campaigns" },
         // { label: t("activities"), href: "/activities" },
         // { label: t("transparency"), href: "/transparency" },
-         { label: t("contact"), href: "/contact" },
+        { label: t("contact"), href: "/contact" },
     ];
 
     function switchLanguage() {
@@ -66,6 +66,14 @@ export default function Navbar() {
                     >
                         {locale === "en" ? "বাংলা" : "English"}
                     </button>
+                    <Link
+                        href={`/${locale}/admin/login`}
+                        className="rounded-md border border-gray-300 p-2 text-gray-700 transition hover:bg-gray-50 hover:text-emerald-700"
+                        aria-label={t("adminLogin")}
+                        title={t("adminLogin")}
+                    >
+                        <UserIcon />
+                    </Link>
 
                     <Link
                         href={`/${locale}/donate`}
@@ -108,7 +116,15 @@ export default function Navbar() {
                         >
                             {locale === "en" ? "বাংলা" : "English"}
                         </button>
-
+                        <Link
+                            href={`/${locale}/admin/login`}
+                            onClick={() => setMenuOpen(false)}
+                            className="w-fit rounded-md border border-gray-300 p-2 text-gray-700 hover:bg-gray-50 hover:text-emerald-700"
+                            aria-label={t("adminLogin")}
+                            title={t("adminLogin")}
+                        >
+                            <UserIcon />
+                        </Link>
                         <Link
                             href={`/${locale}/donate`}
                             onClick={() => setMenuOpen(false)}
