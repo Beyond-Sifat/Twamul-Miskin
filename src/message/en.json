@@ -265,5 +265,26 @@
     "copyright": "All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "terms": "Terms and Conditions"
-  }
+  },
+
+
+  "admin": {
+    "login": {
+        "title": "Admin sign in",
+        "email": "Email",
+        "password": "Password",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "submit": "Sign in",
+        "submitting": "Signing in...",
+        "invalidCredentials": "Invalid email or password",
+        "failed": "Something went wrong. Please try again."
+    },
+    "dashboard": {
+        "title": "Admin Panel",
+        "home": "Dashboard",
+        "welcome": "You are signed in.",
+        "signOut": "Sign out"
+    }
+}
 }

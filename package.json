@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
-    "jose": "^6.2.18",
+    "jose": "^6.2.19",
     "lucide-react": "^1.61.0",
     "mongoose": "^9.11.4",
     "next": "16.4.3",

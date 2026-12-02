@@ -25,9 +25,9 @@ if (await admin.findOne({ email })) {
     await mongoose.disconnect();
     process.exit(1);
 }
-const passwordHashed = await bcrypt.hash(password, 12);
+const passwordHash = await bcrypt.hash(password, 12);
 const now = new Date();
-await admin.insertOne({email, passwordHashed, createdAt: now, updatedAt: now});
+await admin.insertOne({ email, passwordHash, createdAt: now, updatedAt: now });
 
 console.log(`Admin created: ${email}`);
 await mongoose.disconnect();

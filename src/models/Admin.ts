@@ -3,7 +3,9 @@ import { model, models, Schema } from "mongoose";
 const adminSchema = new Schema(
     {
         email: { type: String, required: true, unique: true, lowercase: true, trim: true },
-        password: { type: String, required: true },
+        //password: { type: String, required: true },
+        passwordHash: { type: String, required: true }, // the scrambled password, never the real one
+
     },
     { timestamps: true }
 )
