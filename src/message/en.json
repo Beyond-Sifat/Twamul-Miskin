@@ -9,7 +9,8 @@
     "donate": "Donate Now",
     "language": "Language",
     "menu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "adminLogin": "Admin Login"
   },
   "Home": {
     "hero": {
